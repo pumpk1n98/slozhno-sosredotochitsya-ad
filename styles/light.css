@@ -1,16 +1,29 @@
-/*
-  Специально для светлой темы при наличии класса.
-  Здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
-
 :root.theme-light {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
+  color-scheme: light;
+  --accent: #ff8dcb;
+  --ink: #353430;
+  --paper: #fff1f7;
+  --title: #ffc2e6;
+  --ui: #353430;
+  --label: #353430;
+  --hover: rgb(50 49 45 / 0.4);
+  --cover: url('../images/cover-image-light.png');
+  --rec: none;
+  --shadow: #ff8dcb;
 }
 
-.theme-light .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark) {
+    color-scheme: light;
+    --accent: #ff8dcb;
+    --ink: #353430;
+    --paper: #fff1f7;
+    --title: #ffc2e6;
+    --ui: #353430;
+    --label: #353430;
+    --hover: rgb(50 49 45 / 0.4);
+    --cover: url('../images/cover-image-light.png');
+    --rec: none;
+    --shadow: #ff8dcb;
+  }
 }
